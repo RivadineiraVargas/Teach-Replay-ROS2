@@ -1,0 +1,48 @@
+[0.008s] Invoking command in '/home/user/host/teach-replay/make/build/roselito_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_gazebo -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_gazebo
+[0.036s] -- The C compiler identification is GNU 11.4.0
+[0.064s] -- The CXX compiler identification is GNU 11.4.0
+[0.067s] -- Detecting C compiler ABI info
+[0.100s] -- Detecting C compiler ABI info - done
+[0.103s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.104s] -- Detecting C compile features
+[0.104s] -- Detecting C compile features - done
+[0.105s] -- Detecting CXX compiler ABI info
+[0.145s] -- Detecting CXX compiler ABI info - done
+[0.152s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.152s] -- Detecting CXX compile features
+[0.153s] -- Detecting CXX compile features - done
+[0.156s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.241s] -- Found Python3: /home/user/ros2/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.306s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.356s] -- Added test 'lint_cmake' to check CMake code style
+[0.359s] -- Added test 'xmllint' to check XML markup files
+[0.359s] -- Configuring done
+[0.359s] -- Generating done
+[0.360s] -- Build files have been written to: /home/user/host/teach-replay/make/build/roselito_gazebo
+[0.365s] Invoked command in '/home/user/host/teach-replay/make/build/roselito_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_gazebo -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_gazebo
+[0.366s] Invoking command in '/home/user/host/teach-replay/make/build/roselito_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_gazebo -- -j20 -l20
+[0.383s] Invoked command in '/home/user/host/teach-replay/make/build/roselito_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_gazebo -- -j20 -l20
+[0.383s] Invoking command in '/home/user/host/teach-replay/make/build/roselito_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_gazebo
+[0.388s] -- Install configuration: ""
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/launch/
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/launch//start.launch
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/urdf/
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/urdf//roselito.xacro
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/worlds/
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/worlds//willow_garage.world
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/ament_index/resource_index/package_run_dependencies/roselito_gazebo
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/ament_index/resource_index/parent_prefix_path/roselito_gazebo
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/environment/ament_prefix_path.sh
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/environment/ament_prefix_path.dsv
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/environment/path.sh
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/environment/path.dsv
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/local_setup.bash
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/local_setup.sh
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/local_setup.zsh
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/local_setup.dsv
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.dsv
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/ament_index/resource_index/packages/roselito_gazebo
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/cmake/roselito_gazeboConfig.cmake
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/cmake/roselito_gazeboConfig-version.cmake
+[0.388s] -- Installing: /home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.xml
+[0.397s] Invoked command in '/home/user/host/teach-replay/make/build/roselito_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_gazebo

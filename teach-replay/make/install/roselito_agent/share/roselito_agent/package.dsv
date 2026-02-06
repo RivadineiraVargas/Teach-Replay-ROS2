@@ -1,0 +1,11 @@
+source;share/roselito_agent/hook/cmake_prefix_path.ps1
+source;share/roselito_agent/hook/cmake_prefix_path.dsv
+source;share/roselito_agent/hook/cmake_prefix_path.sh
+source;share/roselito_agent/hook/pythonpath.ps1
+source;share/roselito_agent/hook/pythonpath.dsv
+source;share/roselito_agent/hook/pythonpath.sh
+source;share/roselito_agent/local_setup.bash
+source;share/roselito_agent/local_setup.dsv
+source;share/roselito_agent/local_setup.ps1
+source;share/roselito_agent/local_setup.sh
+source;share/roselito_agent/local_setup.zsh

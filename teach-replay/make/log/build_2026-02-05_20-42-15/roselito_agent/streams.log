@@ -1,0 +1,74 @@
+[0.009s] Invoking command in '/home/user/host/teach-replay/make/build/roselito_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_agent -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_agent
+[0.038s] -- The C compiler identification is GNU 11.4.0
+[0.067s] -- The CXX compiler identification is GNU 11.4.0
+[0.071s] -- Detecting C compiler ABI info
+[0.103s] -- Detecting C compiler ABI info - done
+[0.107s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.107s] -- Detecting C compile features
+[0.107s] -- Detecting C compile features - done
+[0.109s] -- Detecting CXX compiler ABI info
+[0.149s] -- Detecting CXX compiler ABI info - done
+[0.152s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.153s] -- Detecting CXX compile features
+[0.153s] -- Detecting CXX compile features - done
+[0.154s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[0.245s] -- Found Python3: /home/user/ros2/bin/python3 (found version "3.10.12") found components: Interpreter 
+[0.310s] -- Found rclpy: 3.3.19 (/opt/ros/humble/share/rclpy/cmake)
+[0.356s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[0.401s] -- Added test 'flake8' to check Python code syntax and style conventions
+[0.401s] -- Added test 'lint_cmake' to check CMake code style
+[0.401s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[0.401s] -- Added test 'xmllint' to check XML markup files
+[0.402s] -- Configuring done
+[0.404s] -- Generating done
+[0.405s] -- Build files have been written to: /home/user/host/teach-replay/make/build/roselito_agent
+[0.414s] Invoked command in '/home/user/host/teach-replay/make/build/roselito_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_agent -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_agent
+[0.415s] Invoking command in '/home/user/host/teach-replay/make/build/roselito_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_agent -- -j20 -l20
+[0.439s] Built target ament_cmake_python_copy_roselito_agent
+[0.560s] running egg_info
+[0.560s] creating roselito_agent.egg-info
+[0.560s] writing roselito_agent.egg-info/PKG-INFO
+[0.560s] writing dependency_links to roselito_agent.egg-info/dependency_links.txt
+[0.560s] writing top-level names to roselito_agent.egg-info/top_level.txt
+[0.560s] writing manifest file 'roselito_agent.egg-info/SOURCES.txt'
+[0.561s] reading manifest file 'roselito_agent.egg-info/SOURCES.txt'
+[0.561s] writing manifest file 'roselito_agent.egg-info/SOURCES.txt'
+[0.575s] Built target ament_cmake_python_build_roselito_agent_egg
+[0.580s] Invoked command in '/home/user/host/teach-replay/make/build/roselito_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_agent -- -j20 -l20
+[0.580s] Invoking command in '/home/user/host/teach-replay/make/build/roselito_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_agent
+[0.583s] -- Install configuration: ""
+[0.583s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/environment/pythonpath.sh
+[0.583s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/environment/pythonpath.dsv
+[0.584s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent-0.1.0-py3.10.egg-info
+[0.584s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent-0.1.0-py3.10.egg-info/PKG-INFO
+[0.584s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent-0.1.0-py3.10.egg-info/top_level.txt
+[0.584s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent-0.1.0-py3.10.egg-info/SOURCES.txt
+[0.584s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent-0.1.0-py3.10.egg-info/dependency_links.txt
+[0.584s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent
+[0.584s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent/__init__.py
+[0.601s] Listing '/home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent'...
+[0.601s] Compiling '/home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages/roselito_agent/__init__.py'...
+[0.603s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/roselito_agent/teach_route
+[0.603s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/lib/roselito_agent/replay_route
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/launch/
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/launch//pop_waypoint.launch
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/launch//save_route.launch
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/launch//push_waypoint.launch
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/launch//teach_route.launch
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/launch//replay_route.launch
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/ament_index/resource_index/package_run_dependencies/roselito_agent
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/ament_index/resource_index/parent_prefix_path/roselito_agent
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/environment/ament_prefix_path.sh
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/environment/ament_prefix_path.dsv
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/environment/path.sh
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/environment/path.dsv
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/local_setup.bash
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/local_setup.sh
+[0.604s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/local_setup.zsh
+[0.605s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/local_setup.dsv
+[0.605s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.dsv
+[0.605s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/ament_index/resource_index/packages/roselito_agent
+[0.605s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/cmake/roselito_agentConfig.cmake
+[0.605s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/cmake/roselito_agentConfig-version.cmake
+[0.605s] -- Installing: /home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.xml
+[0.606s] Invoked command in '/home/user/host/teach-replay/make/build/roselito_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_agent

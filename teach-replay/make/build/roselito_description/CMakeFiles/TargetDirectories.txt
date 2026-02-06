@@ -1,0 +1,9 @@
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/uninstall.dir
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/roselito_description_uninstall.dir
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/test.dir
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/edit_cache.dir
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/rebuild_cache.dir
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/list_install_components.dir
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/install.dir
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/install/local.dir
+/home/user/host/teach-replay/make/build/roselito_description/CMakeFiles/install/strip.dir

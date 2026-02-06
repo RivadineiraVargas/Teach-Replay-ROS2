@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+13afc0ff9ede3df638b231616056ed5a CMakeFiles/roselito_description_uninstall

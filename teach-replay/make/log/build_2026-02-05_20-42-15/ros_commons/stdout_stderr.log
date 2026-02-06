@@ -1,0 +1,42 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+-- Found Python3: /home/user/ros2/bin/python3 (found version "3.10.12") found components: Interpreter 
+-- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+-- Added test 'lint_cmake' to check CMake code style
+-- Added test 'xmllint' to check XML markup files
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /home/user/host/teach-replay/make/build/ros_commons
+-- Install configuration: ""
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/launch/
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/launch//rviz.launch
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/launch//rqt.launch
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/urdf/
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/urdf//gazebo.xacro
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/urdf//domain.xacro
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ament_index/resource_index/package_run_dependencies/ros_commons
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ament_index/resource_index/parent_prefix_path/ros_commons
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/environment/ament_prefix_path.sh
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/environment/ament_prefix_path.dsv
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/environment/path.sh
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/environment/path.dsv
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/local_setup.bash
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/local_setup.sh
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/local_setup.zsh
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/local_setup.dsv
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.dsv
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ament_index/resource_index/packages/ros_commons
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/cmake/ros_commonsConfig.cmake
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/cmake/ros_commonsConfig-version.cmake
+-- Installing: /home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.xml

@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+95c67106fdd494f6833c0f1eb92fc95f CMakeFiles/ament_cmake_python_build_roselito_agent_egg
+86c4196bc8b1e1252cbf42d82c27f243 CMakeFiles/ament_cmake_python_copy_roselito_agent
+f947d1d8661fe4f590f0ecf36d6ea840 CMakeFiles/roselito_agent_uninstall

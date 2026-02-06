@@ -1,0 +1,552 @@
+[0.051s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', '--log-base', 'make/log', 'build', '--build-base', 'make/build', '--install-base', 'make/install']
+[0.051s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base='make/log', log_level=None, verb_name='build', build_base='/home/user/host/teach-replay/make/build', install_base='/home/user/host/teach-replay/make/install', merge_install=False, symlink_install=False, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=20, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x7ff20ba20b80>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x7ff20ba205b0>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x7ff20ba205b0>>, mixin_verb=('build',))
+[0.121s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.121s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.121s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.121s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.121s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.121s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.121s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/user/host/teach-replay'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.121s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extension 'colcon_meta'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extensions ['ros']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extension 'ros'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extensions ['cmake', 'python']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extension 'cmake'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extension 'python'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extensions ['python_setup_py']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make) by extension 'python_setup_py'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/build) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/build) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/build) ignored
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/install) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/install) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/install) ignored
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/log) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/log) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(make/log) ignored
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['ignore', 'ignore_ament_install']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ignore'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ignore_ament_install'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['colcon_pkg']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'colcon_pkg'
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['colcon_meta']
+[0.127s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'ros'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['cmake', 'python']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'cmake'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'python'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extensions ['python_setup_py']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(maps) by extension 'python_setup_py'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extension 'ros'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extensions ['cmake', 'python']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extension 'cmake'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extension 'python'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extensions ['python_setup_py']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(route) by extension 'python_setup_py'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'ros'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['cmake', 'python']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'cmake'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extensions ['python_setup_py']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts) by extension 'python_setup_py'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extension 'ignore_ament_install'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extensions ['colcon_pkg']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extension 'colcon_pkg'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extensions ['colcon_meta']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extension 'colcon_meta'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extensions ['ros']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extension 'ros'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extensions ['cmake', 'python']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extension 'cmake'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extension 'python'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extensions ['python_setup_py']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make) by extension 'python_setup_py'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/build) by extensions ['ignore', 'ignore_ament_install']
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/build) by extension 'ignore'
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/build) ignored
+[0.128s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/install) by extensions ['ignore', 'ignore_ament_install']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/install) by extension 'ignore'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/install) ignored
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/log) by extensions ['ignore', 'ignore_ament_install']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/log) by extension 'ignore'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(scripts/make/log) ignored
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extensions ['ignore', 'ignore_ament_install']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extension 'ignore'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extension 'ignore_ament_install'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extensions ['colcon_pkg']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extension 'colcon_pkg'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extensions ['colcon_meta']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extension 'colcon_meta'
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extensions ['ros']
+[0.129s] Level 1:colcon.colcon_core.package_identification:_identify(src/ros_commons) by extension 'ros'
+[0.130s] DEBUG:colcon.colcon_core.package_identification:Package 'src/ros_commons' with type 'ros.ament_cmake' and name 'ros_commons'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extensions ['ignore', 'ignore_ament_install']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extension 'ignore'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extension 'ignore_ament_install'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extensions ['colcon_pkg']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extension 'colcon_pkg'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extensions ['colcon_meta']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extension 'colcon_meta'
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extensions ['ros']
+[0.130s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_agent) by extension 'ros'
+[0.131s] DEBUG:colcon.colcon_core.package_identification:Package 'src/roselito_agent' with type 'ros.ament_cmake' and name 'roselito_agent'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extensions ['ignore', 'ignore_ament_install']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extension 'ignore'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extension 'ignore_ament_install'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extensions ['colcon_pkg']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extension 'colcon_pkg'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extensions ['colcon_meta']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extension 'colcon_meta'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extensions ['ros']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_description) by extension 'ros'
+[0.131s] DEBUG:colcon.colcon_core.package_identification:Package 'src/roselito_description' with type 'ros.ament_cmake' and name 'roselito_description'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extensions ['ignore', 'ignore_ament_install']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extension 'ignore'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extension 'ignore_ament_install'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extensions ['colcon_pkg']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extension 'colcon_pkg'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extensions ['colcon_meta']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extension 'colcon_meta'
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extensions ['ros']
+[0.131s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gazebo) by extension 'ros'
+[0.132s] DEBUG:colcon.colcon_core.package_identification:Package 'src/roselito_gazebo' with type 'ros.ament_cmake' and name 'roselito_gazebo'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extensions ['ignore', 'ignore_ament_install']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extension 'ignore'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extension 'ignore_ament_install'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extensions ['colcon_pkg']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extension 'colcon_pkg'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extensions ['colcon_meta']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extension 'colcon_meta'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extensions ['ros']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_gui) by extension 'ros'
+[0.132s] DEBUG:colcon.colcon_core.package_identification:Package 'src/roselito_gui' with type 'ros.ament_cmake' and name 'roselito_gui'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extensions ['ignore', 'ignore_ament_install']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extension 'ignore'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extension 'ignore_ament_install'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extensions ['colcon_pkg']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extension 'colcon_pkg'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extensions ['colcon_meta']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extension 'colcon_meta'
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extensions ['ros']
+[0.132s] Level 1:colcon.colcon_core.package_identification:_identify(src/roselito_navigation) by extension 'ros'
+[0.132s] DEBUG:colcon.colcon_core.package_identification:Package 'src/roselito_navigation' with type 'ros.ament_cmake' and name 'roselito_navigation'
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.132s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.148s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.149s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 6 installed packages in /home/user/host/roselito_simulation/make/install
+[0.149s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 366 installed packages in /opt/ros/humble
+[0.150s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'cmake_target' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'cmake_clean_cache' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'cmake_clean_first' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'cmake_force_configure' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'ament_cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'catkin_cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'ros_commons' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.171s] DEBUG:colcon.colcon_core.verb:Building package 'ros_commons' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/host/teach-replay/make/build/ros_commons', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/host/teach-replay/make/install/ros_commons', 'merge_install': False, 'path': '/home/user/host/teach-replay/src/ros_commons', 'symlink_install': False, 'test_result_base': None}
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'cmake_target' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'cmake_clean_cache' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'cmake_clean_first' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'cmake_force_configure' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'ament_cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'catkin_cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_agent' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.171s] DEBUG:colcon.colcon_core.verb:Building package 'roselito_agent' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/host/teach-replay/make/build/roselito_agent', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/host/teach-replay/make/install/roselito_agent', 'merge_install': False, 'path': '/home/user/host/teach-replay/src/roselito_agent', 'symlink_install': False, 'test_result_base': None}
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'cmake_target' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.171s] DEBUG:colcon.colcon_core.verb:Building package 'roselito_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/host/teach-replay/make/build/roselito_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/host/teach-replay/make/install/roselito_description', 'merge_install': False, 'path': '/home/user/host/teach-replay/src/roselito_description', 'symlink_install': False, 'test_result_base': None}
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'cmake_args' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'cmake_target' from command line to 'None'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'cmake_clean_cache' from command line to 'False'
+[0.171s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'cmake_clean_first' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'cmake_force_configure' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'ament_cmake_args' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'catkin_cmake_args' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gazebo' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.172s] DEBUG:colcon.colcon_core.verb:Building package 'roselito_gazebo' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/host/teach-replay/make/build/roselito_gazebo', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/host/teach-replay/make/install/roselito_gazebo', 'merge_install': False, 'path': '/home/user/host/teach-replay/src/roselito_gazebo', 'symlink_install': False, 'test_result_base': None}
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'cmake_args' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'cmake_target' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'cmake_clean_cache' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'cmake_clean_first' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'cmake_force_configure' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'ament_cmake_args' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'catkin_cmake_args' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_navigation' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.172s] DEBUG:colcon.colcon_core.verb:Building package 'roselito_navigation' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/host/teach-replay/make/build/roselito_navigation', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/host/teach-replay/make/install/roselito_navigation', 'merge_install': False, 'path': '/home/user/host/teach-replay/src/roselito_navigation', 'symlink_install': False, 'test_result_base': None}
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'cmake_args' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'cmake_target' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'cmake_clean_cache' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'cmake_clean_first' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'cmake_force_configure' from command line to 'False'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'ament_cmake_args' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'catkin_cmake_args' from command line to 'None'
+[0.172s] Level 5:colcon.colcon_core.verb:set package 'roselito_gui' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.172s] DEBUG:colcon.colcon_core.verb:Building package 'roselito_gui' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/user/host/teach-replay/make/build/roselito_gui', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/user/host/teach-replay/make/install/roselito_gui', 'merge_install': False, 'path': '/home/user/host/teach-replay/src/roselito_gui', 'symlink_install': False, 'test_result_base': None}
+[0.172s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.173s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.173s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/host/teach-replay/src/ros_commons' with build type 'ament_cmake'
+[0.173s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/host/teach-replay/src/ros_commons'
+[0.174s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.174s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.174s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.176s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/host/teach-replay/src/roselito_agent' with build type 'ament_cmake'
+[0.176s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/host/teach-replay/src/roselito_agent'
+[0.176s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.176s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.178s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/host/teach-replay/src/roselito_description' with build type 'ament_cmake'
+[0.178s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/host/teach-replay/src/roselito_description'
+[0.178s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.178s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.180s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/host/teach-replay/src/roselito_gazebo' with build type 'ament_cmake'
+[0.180s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/host/teach-replay/src/roselito_gazebo'
+[0.180s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.180s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.182s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/host/teach-replay/src/roselito_navigation' with build type 'ament_cmake'
+[0.182s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/host/teach-replay/src/roselito_navigation'
+[0.182s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.182s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.185s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/ros_commons': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/ros_commons -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/ros_commons
+[0.186s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_agent -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_agent
+[0.187s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_description -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_description
+[0.188s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_gazebo -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_gazebo
+[0.190s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_navigation -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_navigation
+[0.521s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_description -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_description
+[0.521s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_description -- -j20 -l20
+[0.537s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/ros_commons' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/ros_commons -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/ros_commons
+[0.538s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/ros_commons': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/ros_commons -- -j20 -l20
+[0.540s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_description -- -j20 -l20
+[0.545s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_description
+[0.546s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_gazebo -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_gazebo
+[0.546s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_gazebo -- -j20 -l20
+[0.546s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_navigation -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_navigation
+[0.547s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_navigation -- -j20 -l20
+[0.549s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_description)
+[0.549s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_description
+[0.550s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description' for CMake module files
+[0.550s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description' for CMake config files
+[0.551s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_description', 'cmake_prefix_path')
+[0.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/hook/cmake_prefix_path.ps1'
+[0.551s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/hook/cmake_prefix_path.dsv'
+[0.551s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/hook/cmake_prefix_path.sh'
+[0.552s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description/bin'
+[0.552s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description/lib/pkgconfig/roselito_description.pc'
+[0.552s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description/lib/python3.10/site-packages'
+[0.552s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description/bin'
+[0.552s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.ps1'
+[0.553s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.dsv'
+[0.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.sh'
+[0.553s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.bash'
+[0.554s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.zsh'
+[0.554s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_description/share/colcon-core/packages/roselito_description)
+[0.554s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_description)
+[0.554s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description' for CMake module files
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description' for CMake config files
+[0.555s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_description', 'cmake_prefix_path')
+[0.555s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/hook/cmake_prefix_path.ps1'
+[0.555s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/hook/cmake_prefix_path.dsv'
+[0.555s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/hook/cmake_prefix_path.sh'
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description/bin'
+[0.555s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description/lib/pkgconfig/roselito_description.pc'
+[0.556s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description/lib/python3.10/site-packages'
+[0.556s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_description/bin'
+[0.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.ps1'
+[0.556s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.dsv'
+[0.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.sh'
+[0.556s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.bash'
+[0.557s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_description/share/roselito_description/package.zsh'
+[0.557s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_description/share/colcon-core/packages/roselito_description)
+[0.558s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/ros_commons' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/ros_commons -- -j20 -l20
+[0.559s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/ros_commons': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/ros_commons
+[0.563s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_gazebo -- -j20 -l20
+[0.564s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_gazebo': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_gazebo
+[0.564s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_navigation -- -j20 -l20
+[0.565s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_navigation': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_navigation
+[0.566s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_commons)
+[0.566s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons' for CMake module files
+[0.566s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/ros_commons' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/ros_commons
+[0.566s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons' for CMake config files
+[0.566s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_commons', 'cmake_prefix_path')
+[0.566s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/hook/cmake_prefix_path.ps1'
+[0.567s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/hook/cmake_prefix_path.dsv'
+[0.567s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/hook/cmake_prefix_path.sh'
+[0.567s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons/bin'
+[0.567s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons/lib/pkgconfig/ros_commons.pc'
+[0.567s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons/lib/python3.10/site-packages'
+[0.567s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons/bin'
+[0.567s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.ps1'
+[0.568s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.dsv'
+[0.570s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.sh'
+[0.571s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.bash'
+[0.571s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.zsh'
+[0.571s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/ros_commons/share/colcon-core/packages/ros_commons)
+[0.571s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(ros_commons)
+[0.571s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons' for CMake module files
+[0.571s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons' for CMake config files
+[0.572s] Level 1:colcon.colcon_core.shell:create_environment_hook('ros_commons', 'cmake_prefix_path')
+[0.572s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/hook/cmake_prefix_path.ps1'
+[0.572s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/hook/cmake_prefix_path.dsv'
+[0.572s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/hook/cmake_prefix_path.sh'
+[0.572s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons/bin'
+[0.572s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons/lib/pkgconfig/ros_commons.pc'
+[0.572s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons/lib/python3.10/site-packages'
+[0.573s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/ros_commons/bin'
+[0.573s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.ps1'
+[0.573s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.dsv'
+[0.573s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.sh'
+[0.573s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.bash'
+[0.573s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/ros_commons/share/ros_commons/package.zsh'
+[0.574s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/ros_commons/share/colcon-core/packages/ros_commons)
+[0.574s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/user/host/teach-replay/src/roselito_gui' with build type 'ament_cmake'
+[0.574s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/user/host/teach-replay/src/roselito_gui'
+[0.574s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.574s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.576s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_gazebo)
+[0.577s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo' for CMake module files
+[0.577s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_gazebo' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_gazebo
+[0.578s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo' for CMake config files
+[0.578s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_gazebo', 'cmake_prefix_path')
+[0.578s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/hook/cmake_prefix_path.ps1'
+[0.578s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/hook/cmake_prefix_path.dsv'
+[0.578s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/hook/cmake_prefix_path.sh'
+[0.578s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo/bin'
+[0.578s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo/lib/pkgconfig/roselito_gazebo.pc'
+[0.579s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo/lib/python3.10/site-packages'
+[0.579s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo/bin'
+[0.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.ps1'
+[0.579s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.dsv'
+[0.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.sh'
+[0.579s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.bash'
+[0.580s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.zsh'
+[0.580s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_gazebo/share/colcon-core/packages/roselito_gazebo)
+[0.580s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_gazebo)
+[0.580s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo' for CMake module files
+[0.580s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo' for CMake config files
+[0.580s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_gazebo', 'cmake_prefix_path')
+[0.581s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/hook/cmake_prefix_path.ps1'
+[0.581s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/hook/cmake_prefix_path.dsv'
+[0.581s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/hook/cmake_prefix_path.sh'
+[0.581s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo/bin'
+[0.581s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo/lib/pkgconfig/roselito_gazebo.pc'
+[0.581s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo/lib/python3.10/site-packages'
+[0.582s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gazebo/bin'
+[0.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.ps1'
+[0.582s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.dsv'
+[0.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.sh'
+[0.582s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.bash'
+[0.583s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gazebo/share/roselito_gazebo/package.zsh'
+[0.583s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_gazebo/share/colcon-core/packages/roselito_gazebo)
+[0.583s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_navigation)
+[0.583s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation' for CMake module files
+[0.583s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation' for CMake config files
+[0.584s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_navigation', 'cmake_prefix_path')
+[0.584s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_navigation' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_navigation
+[0.584s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/hook/cmake_prefix_path.ps1'
+[0.584s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/hook/cmake_prefix_path.dsv'
+[0.584s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/hook/cmake_prefix_path.sh'
+[0.584s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation/bin'
+[0.584s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation/lib/pkgconfig/roselito_navigation.pc'
+[0.584s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation/lib/python3.10/site-packages'
+[0.585s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation/bin'
+[0.585s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.ps1'
+[0.585s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.dsv'
+[0.585s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.sh'
+[0.585s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.bash'
+[0.585s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.zsh'
+[0.586s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_navigation/share/colcon-core/packages/roselito_navigation)
+[0.586s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_navigation)
+[0.586s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation' for CMake module files
+[0.586s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation' for CMake config files
+[0.586s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_navigation', 'cmake_prefix_path')
+[0.586s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/hook/cmake_prefix_path.ps1'
+[0.586s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/hook/cmake_prefix_path.dsv'
+[0.587s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/hook/cmake_prefix_path.sh'
+[0.587s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation/bin'
+[0.587s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation/lib/pkgconfig/roselito_navigation.pc'
+[0.587s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation/lib/python3.10/site-packages'
+[0.587s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_navigation/bin'
+[0.587s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.ps1'
+[0.587s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.dsv'
+[0.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.sh'
+[0.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.bash'
+[0.588s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_navigation/share/roselito_navigation/package.zsh'
+[0.588s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_navigation/share/colcon-core/packages/roselito_navigation)
+[0.590s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_gui': AMENT_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:/home/user/host/roselito_simulation/make/install/roselito_navigation:/home/user/host/roselito_simulation/make/install/roselito_gui:/home/user/host/roselito_simulation/make/install/roselito_gazebo:/home/user/host/roselito_simulation/make/install/roselito_description:/home/user/host/roselito_simulation/make/install/roselito_agent:/home/user/host/roselito_simulation/make/install/ros_commons:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_gui -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_gui
+[0.591s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_agent -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_agent
+[0.591s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_agent -- -j20 -l20
+[0.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_agent -- -j20 -l20
+[0.757s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_agent': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_agent
+[0.782s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_agent)
+[0.782s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent' for CMake module files
+[0.782s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_agent' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_agent
+[0.783s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent' for CMake config files
+[0.783s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_agent', 'cmake_prefix_path')
+[0.783s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/cmake_prefix_path.ps1'
+[0.783s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/cmake_prefix_path.dsv'
+[0.783s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/cmake_prefix_path.sh'
+[0.783s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/lib'
+[0.784s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/bin'
+[0.784s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/lib/pkgconfig/roselito_agent.pc'
+[0.784s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages'
+[0.784s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_agent', 'pythonpath')
+[0.784s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/pythonpath.ps1'
+[0.784s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/pythonpath.dsv'
+[0.784s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/pythonpath.sh'
+[0.785s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/bin'
+[0.785s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.ps1'
+[0.785s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.dsv'
+[0.785s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.sh'
+[0.785s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.bash'
+[0.786s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.zsh'
+[0.786s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_agent/share/colcon-core/packages/roselito_agent)
+[0.786s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_agent)
+[0.786s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent' for CMake module files
+[0.786s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent' for CMake config files
+[0.786s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_agent', 'cmake_prefix_path')
+[0.786s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/cmake_prefix_path.ps1'
+[0.787s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/cmake_prefix_path.dsv'
+[0.787s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/cmake_prefix_path.sh'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/lib'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/bin'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/lib/pkgconfig/roselito_agent.pc'
+[0.787s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/lib/python3.10/site-packages'
+[0.787s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_agent', 'pythonpath')
+[0.787s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/pythonpath.ps1'
+[0.788s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/pythonpath.dsv'
+[0.788s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/hook/pythonpath.sh'
+[0.788s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_agent/bin'
+[0.788s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.ps1'
+[0.788s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.dsv'
+[0.789s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.sh'
+[0.789s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.bash'
+[0.789s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_agent/share/roselito_agent/package.zsh'
+[0.789s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_agent/share/colcon-core/packages/roselito_agent)
+[0.909s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_gui' returned '0': AMENT_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:/home/user/host/roselito_simulation/make/install/roselito_navigation:/home/user/host/roselito_simulation/make/install/roselito_gui:/home/user/host/roselito_simulation/make/install/roselito_gazebo:/home/user/host/roselito_simulation/make/install/roselito_description:/home/user/host/roselito_simulation/make/install/roselito_agent:/home/user/host/roselito_simulation/make/install/ros_commons:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake /home/user/host/teach-replay/src/roselito_gui -DCMAKE_INSTALL_PREFIX=/home/user/host/teach-replay/make/install/roselito_gui
+[0.910s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_gui': AMENT_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:/home/user/host/roselito_simulation/make/install/roselito_navigation:/home/user/host/roselito_simulation/make/install/roselito_gui:/home/user/host/roselito_simulation/make/install/roselito_gazebo:/home/user/host/roselito_simulation/make/install/roselito_description:/home/user/host/roselito_simulation/make/install/roselito_agent:/home/user/host/roselito_simulation/make/install/ros_commons:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_gui -- -j20 -l20
+[0.931s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_gui' returned '0': AMENT_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:/home/user/host/roselito_simulation/make/install/roselito_navigation:/home/user/host/roselito_simulation/make/install/roselito_gui:/home/user/host/roselito_simulation/make/install/roselito_gazebo:/home/user/host/roselito_simulation/make/install/roselito_description:/home/user/host/roselito_simulation/make/install/roselito_agent:/home/user/host/roselito_simulation/make/install/ros_commons:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --build /home/user/host/teach-replay/make/build/roselito_gui -- -j20 -l20
+[0.931s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/user/host/teach-replay/make/build/roselito_gui': AMENT_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:/home/user/host/roselito_simulation/make/install/roselito_navigation:/home/user/host/roselito_simulation/make/install/roselito_gui:/home/user/host/roselito_simulation/make/install/roselito_gazebo:/home/user/host/roselito_simulation/make/install/roselito_description:/home/user/host/roselito_simulation/make/install/roselito_agent:/home/user/host/roselito_simulation/make/install/ros_commons:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_gui
+[0.940s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_gui)
+[0.940s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui' for CMake module files
+[0.941s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/user/host/teach-replay/make/build/roselito_gui' returned '0': AMENT_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:${AMENT_PREFIX_PATH} CMAKE_PREFIX_PATH=/home/user/host/teach-replay/make/install/ros_commons:/home/user/host/roselito_simulation/make/install/roselito_navigation:/home/user/host/roselito_simulation/make/install/roselito_gui:/home/user/host/roselito_simulation/make/install/roselito_gazebo:/home/user/host/roselito_simulation/make/install/roselito_description:/home/user/host/roselito_simulation/make/install/roselito_agent:/home/user/host/roselito_simulation/make/install/ros_commons:/opt/ros/humble VIRTUAL_ENV_PROMPT=(ros2) /usr/bin/cmake --install /home/user/host/teach-replay/make/build/roselito_gui
+[0.941s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui' for CMake config files
+[0.941s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_gui', 'cmake_prefix_path')
+[0.941s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/hook/cmake_prefix_path.ps1'
+[0.941s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/hook/cmake_prefix_path.dsv'
+[0.942s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/hook/cmake_prefix_path.sh'
+[0.942s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui/bin'
+[0.942s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui/lib/pkgconfig/roselito_gui.pc'
+[0.942s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui/lib/python3.10/site-packages'
+[0.943s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui/bin'
+[0.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.ps1'
+[0.943s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.dsv'
+[0.943s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.sh'
+[0.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.bash'
+[0.944s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.zsh'
+[0.944s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_gui/share/colcon-core/packages/roselito_gui)
+[0.945s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(roselito_gui)
+[0.945s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui' for CMake module files
+[0.945s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui' for CMake config files
+[0.945s] Level 1:colcon.colcon_core.shell:create_environment_hook('roselito_gui', 'cmake_prefix_path')
+[0.946s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/hook/cmake_prefix_path.ps1'
+[0.946s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/hook/cmake_prefix_path.dsv'
+[0.946s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/hook/cmake_prefix_path.sh'
+[0.947s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui/bin'
+[0.947s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui/lib/pkgconfig/roselito_gui.pc'
+[0.947s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui/lib/python3.10/site-packages'
+[0.947s] Level 1:colcon.colcon_core.environment:checking '/home/user/host/teach-replay/make/install/roselito_gui/bin'
+[0.948s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.ps1'
+[0.948s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.dsv'
+[0.949s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.sh'
+[0.949s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.bash'
+[0.949s] INFO:colcon.colcon_core.shell:Creating package script '/home/user/host/teach-replay/make/install/roselito_gui/share/roselito_gui/package.zsh'
+[0.950s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/user/host/teach-replay/make/install/roselito_gui/share/colcon-core/packages/roselito_gui)
+[0.950s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[0.950s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[0.950s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[0.950s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[0.955s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.notify_send': Could not find 'notify-send'
+[0.955s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[0.955s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[0.955s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[0.957s] DEBUG:colcon.colcon_notification.desktop_notification.notify2:Failed to initialize notify2: org.freedesktop.DBus.Error.Spawn.ExecFailed: /usr/bin/dbus-launch terminated abnormally without any error message
+[0.958s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[0.958s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/host/teach-replay/make/install/local_setup.ps1'
+[0.959s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/host/teach-replay/make/install/_local_setup_util_ps1.py'
+[0.961s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/host/teach-replay/make/install/setup.ps1'
+[0.962s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/host/teach-replay/make/install/local_setup.sh'
+[0.962s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/user/host/teach-replay/make/install/_local_setup_util_sh.py'
+[0.963s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/host/teach-replay/make/install/setup.sh'
+[0.964s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/host/teach-replay/make/install/local_setup.bash'
+[0.964s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/host/teach-replay/make/install/setup.bash'
+[0.965s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/user/host/teach-replay/make/install/local_setup.zsh'
+[0.965s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/user/host/teach-replay/make/install/setup.zsh'

@@ -1,0 +1,11 @@
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/uninstall.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/roselito_agent_uninstall.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/ament_cmake_python_copy_roselito_agent.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/ament_cmake_python_build_roselito_agent_egg.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/test.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/edit_cache.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/rebuild_cache.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/list_install_components.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/install.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/install/local.dir
+/home/user/host/teach-replay/make/build/roselito_agent/CMakeFiles/install/strip.dir
